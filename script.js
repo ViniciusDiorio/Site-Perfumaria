@@ -54,7 +54,7 @@ function initChannels() {
   } else {
     const handlePending = (event) => {
       event.preventDefault();
-      showToast("WhatsApp pronto para ativar — use os e-mails abaixo ou configure o número em script.js.");
+      showToast("Nosso WhatsApp será disponibilizado em breve. Por enquanto, fale conosco pelos e-mails abaixo.");
       const contactEl = document.getElementById("contato");
       if (contactEl) {
         contactEl.scrollIntoView({ behavior: "smooth" });
@@ -79,7 +79,7 @@ function initChannels() {
   } else {
     igLink?.addEventListener("click", (event) => {
       event.preventDefault();
-      showToast("Instagram pronto para ativar — basta informar o @ em script.js.");
+      showToast("Nosso perfil no Instagram será divulgado em breve.");
     });
   }
 }
