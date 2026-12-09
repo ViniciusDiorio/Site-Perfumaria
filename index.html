@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CM Consultoria | Desenvolvimento Cosmético &amp; Perfumaria Natural</title>
+  <meta
+    name="description"
+    content="CM Consultoria em Desenvolvimento Cosmético: formulação técnica, perfumaria masculina e feminina, body splashes com aromas naturais e frutados, sabonetes artesanais e skincare."
+  />
+  <meta property="og:title" content="CM Consultoria | Desenvolvimento Cosmético &amp; Perfumaria Natural" />
+  <meta
+    property="og:description"
+    content="Consultoria técnica para desenvolvimento de perfumes naturais e frutados, body splashes, sabonetes artesanais e linhas cosméticas sob medida."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/cm-logo-transparent.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <!-- Header -->
+  <header class="site-header" id="topo">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="CM Consultoria — Início">
+        <img
+          src="assets/cm-logo-transparent.png"
+          alt="Monograma CM Consultoria"
+          class="brand-logo"
+          width="52"
+          height="52"
+        />
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">CM Consultoria</span>
+          <span class="brand-sub">Desenvolvimento Cosmético</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#inicio" class="nav-link is-active">Início</a>
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#criacoes" class="nav-link">Criações</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#metodo" class="nav-link">Método</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contato" class="btn-header">Falar com a CM</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Abrir menu de navegação"
+        >
+          <span class="menu-toggle-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-backdrop" data-close-menu></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu de navegação">
+      <div class="mobile-drawer-head">
+        <span class="mono-label">Navegação</span>
+        <button type="button" class="drawer-close" data-close-menu aria-label="Fechar menu">
+          Fechar
+        </button>
+      </div>
+      <nav class="mobile-nav" aria-label="Navegação móvel">
+        <a href="#inicio" class="mobile-nav-link" data-close-menu><span>01</span> Início</a>
+        <a href="#especialidades" class="mobile-nav-link" data-close-menu><span>02</span> Especialidades</a>
+        <a href="#criacoes" class="mobile-nav-link" data-close-menu><span>03</span> Criações &amp; Notas</a>
+        <a href="#sobre" class="mobile-nav-link" data-close-menu><span>04</span> Sobre a CM</a>
+        <a href="#metodo" class="mobile-nav-link" data-close-menu><span>05</span> Método</a>
+        <a href="#contato" class="mobile-nav-link" data-close-menu><span>06</span> Contato</a>
+      </nav>
+      <div class="mobile-drawer-foot">
+        <p class="mono-label">Atendimento direto</p>
+        <a href="mailto:adriana.diorio@cmconsultoriacosmeticos.com.br" class="mobile-email">
+          adriana.diorio<wbr>@cmconsultoriacosmeticos.com.br
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="conteudo">
+    <!-- 01 · HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            Consultoria técnica em cosméticos &amp; perfumaria
+          </p>
+
+          <h1 class="hero-title">
+            Consultoria técnica para <em>fórmulas</em> com essência natural.
+          </h1>
+
+          <p class="hero-lead">
+            Acompanhamos marcas e empreendedores do conceito à fórmula pronta para produção —
+            unindo rigor em desenvolvimento cosmético a uma nova frente de perfumes masculinos e
+            femininos, body splashes frutados e sabonetes artesanais.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#contato" class="btn btn-primary">
+              Solicitar consultoria
+              <svg class="icon-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#criacoes" class="btn btn-ghost">Ver perfumes &amp; body splash</a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Destaques da CM Consultoria">
+            <li>Formulação sob medida</li>
+            <li>Fragrâncias masculinas, femininas e unissex</li>
+            <li>Notas naturais e frutadas</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img
+              src="assets/hero-botanical-perfume.jpg"
+              alt="Frasco minimalista de perfume em vidro com tampa de madeira clara sobre pedra travertino, ao lado de pera fresca, folhas de oliveira e balão de vidro com essência botânica dourada sob luz natural"
+              width="960"
+              height="1280"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa editorial clara com letreiro lento em CSS puro -->
+    <div class="editorial-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Formulação Exclusiva</span>
+          <span class="band-dot"></span>
+          <span>Notas Cítricas</span>
+          <span class="band-dot"></span>
+          <span>Acordes de Pera</span>
+          <span class="band-dot"></span>
+          <span>Masculino &amp; Feminino</span>
+          <span class="band-dot"></span>
+          <span>Body Splash</span>
+          <span class="band-dot"></span>
+          <span>Sabonetes Artesanais</span>
+          <span class="band-dot"></span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Formulação Exclusiva</span>
+          <span class="band-dot"></span>
+          <span>Notas Cítricas</span>
+          <span class="band-dot"></span>
+          <span>Acordes de Pera</span>
+          <span class="band-dot"></span>
+          <span>Masculino &amp; Feminino</span>
+          <span class="band-dot"></span>
+          <span>Body Splash</span>
+          <span class="band-dot"></span>
+          <span>Sabonetes Artesanais</span>
+          <span class="band-dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 02 · ESPECIALIDADES -->
+    <section class="section section-paper" id="especialidades">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Especialidades
+            </p>
+            <h2 class="section-title">
+              Rigor de laboratório com sensibilidade <em>botânica</em>.
+            </h2>
+          </div>
+          <p class="section-intro">
+            Cada frente de trabalho combina critério técnico, seleção cuidadosa de matérias-primas
+            e identidade própria — sem fórmulas genéricas de prateleira.
+          </p>
+        </div>
+
+        <ol class="specialties-grid" data-reveal-stagger>
+          <li class="specialty-card">
+            <div class="specialty-top">
+              <span class="mono-index">01</span>
+              <span class="specialty-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M9 3h6M10 3v5.5L5.5 17a2.5 2.5 0 0 0 2.2 3.7h8.6a2.5 2.5 0 0 0 2.2-3.7L14 8.5V3" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M7.5 14.5h9" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="specialty-title">Formulação Cosmética</h3>
+            <p class="specialty-desc">
+              Desenvolvimento de fórmulas exclusivas do zero ou revisão de composições existentes,
+              priorizando segurança, compatibilidade de ativos e viabilidade industrial.
+            </p>
+            <span class="specialty-tag">Sob medida para cada marca</span>
+          </li>
+
+          <li class="specialty-card">
+            <div class="specialty-top">
+              <span class="mono-index">02</span>
+              <span class="specialty-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="7" y="8" width="10" height="12" rx="2.5" stroke="currentColor" stroke-width="1.35" />
+                  <path d="M10 8V5.5h4V8M9 4h6" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                  <path d="M12 12v4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="specialty-title">Perfumaria &amp; Body Splash</h3>
+            <p class="specialty-desc">
+              Criação de fragrâncias masculinas, femininas e compartilháveis com foco em frescor
+              natural, acordes cítricos e frutados suaves como pera e folhas verdes.
+            </p>
+            <span class="specialty-tag">Alta saída &amp; fixação equilibrada</span>
+          </li>
+
+          <li class="specialty-card">
+            <div class="specialty-top">
+              <span class="mono-index">03</span>
+              <span class="specialty-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4.5" y="7.5" width="15" height="9" rx="4.5" stroke="currentColor" stroke-width="1.35" />
+                  <path d="M8.5 12h7" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="specialty-title">Sabonetes Artesanais</h3>
+            <p class="specialty-desc">
+              Desenvolvimento de bases suaves, espuma cremosa e acabamento cuidadoso,
+              alinhando fragrância natural, cor equilibrada e consistência entre lotes.
+            </p>
+            <span class="specialty-tag">Sensorial limpo &amp; estável</span>
+          </li>
+
+          <li class="specialty-card">
+            <div class="specialty-top">
+              <span class="mono-index">04</span>
+              <span class="specialty-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3.5c-2.5 4.2-6 7-6 11a6 6 0 1 0 12 0c0-4-3.5-6.8-6-11Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="specialty-title">Skincare &amp; Cuidados</h3>
+            <p class="specialty-desc">
+              Emulsões, loções, óleos corporais e tratamentos com toque leve, absorção agradável
+              e ativos escolhidos pela função real na pele.
+            </p>
+            <span class="specialty-tag">Texturas leves e funcionais</span>
+          </li>
+
+          <li class="specialty-card">
+            <div class="specialty-top">
+              <span class="mono-index">05</span>
+              <span class="specialty-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.35" />
+                  <path d="M9 12.2 11.1 14.3 15.5 9.8" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="specialty-title">Suporte Técnico</h3>
+            <p class="specialty-desc">
+              Acompanhamento em testes de estabilidade, ajustes de processo, escolha de insumos
+              e documentação técnica para colocar o produto na rua com segurança.
+            </p>
+            <span class="specialty-tag">Apoio da bancada à produção</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03 · CRIAÇÕES & FAMÍLIAS OLFATIVAS -->
+    <section class="section section-sand" id="criacoes">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Criações &amp; Famílias Olfativas
+            </p>
+            <h2 class="section-title">
+              Aromas que nascem da fruta, da folha e da <em>calma</em>.
+            </h2>
+          </div>
+          <p class="section-intro">
+            Exploramos caminhos olfativos naturais — do frescor cítrico vibrante à suavidade
+            da pera — adaptados para perfumes masculinos, femininos, body splashes e sabonetes.
+          </p>
+        </div>
+
+        <!-- Olfactory Filter Tabs -->
+        <div class="olfactory-tabs" role="tablist" aria-label="Filtrar famílias olfativas" data-reveal>
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-filter="todos">
+            Todas as direções
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="citrica">
+            Cítricas &amp; Frescas
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="frutada">
+            Frutadas Suaves
+          </button>
+        </div>
+
+        <div class="creations-stack">
+          <!-- Feature Spread 01: Cítrica -->
+          <article class="creation-spread" data-category="citrica" data-reveal>
+            <div class="creation-media" data-reveal-media>
+              <img
+                src="assets/olfactory-citrus-fresh.jpg"
+                alt="Dois frascos minimalistas de perfume em vidro transparente e âmbar sobre pedra clara com limão siciliano fatiado, casca de bergamota e ramo de alecrim fresco sob luz solar"
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="creation-body">
+              <div class="creation-kicker">
+                <span class="mono-label">Família 01</span>
+                <span class="pill-note">Masculino · Feminino · Unissex</span>
+              </div>
+
+              <h3 class="creation-title">Cítricas &amp; Herbais Frescas</h3>
+
+              <p class="creation-desc">
+                Composições luminosas com abertura limpa e natural. Funcionam muito bem tanto em
+                perfumes masculinos de assinatura fresca quanto em versões femininas ou compartilháveis
+                para uso diário no clima brasileiro.
+              </p>
+
+              <div class="pyramid-interactive" data-pyramid>
+                <div class="pyramid-controls" role="tablist" aria-label="Camadas olfativas da família cítrica">
+                  <button type="button" class="pyramid-btn is-active" role="tab" aria-selected="true" data-stage="saida">
+                    <span>Saída</span>
+                  </button>
+                  <button type="button" class="pyramid-btn" role="tab" aria-selected="false" data-stage="corpo">
+                    <span>Corpo</span>
+                  </button>
+                  <button type="button" class="pyramid-btn" role="tab" aria-selected="false" data-stage="fundo">
+                    <span>Fundo</span>
+                  </button>
+                </div>
+                <div class="pyramid-detail">
+                  <p class="pyramid-notes" data-stage-panel="saida">
+                    <strong>Primeira impressão:</strong> Limão siciliano, bergamota e casca verde com frescor imediato.
+                  </p>
+                  <p class="pyramid-notes" data-stage-panel="corpo" hidden>
+                    <strong>Coração da fragrância:</strong> Alecrim fresco, chá branco e folhas maceradas que sustentam a naturalidade.
+                  </p>
+                  <p class="pyramid-notes" data-stage-panel="fundo" hidden>
+                    <strong>Assinatura na pele:</strong> Cedro claro, vetiver suave e almíscar limpo para fixação equilibrada.
+                  </p>
+                </div>
+              </div>
+
+              <div class="creation-footer">
+                <span class="mono-label">Aplicação: Deo Colônia · Perfume · Body Splash</span>
+                <a href="#contato" class="text-link">
+                  Conversar sobre esta linha
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature Spread 02: Frutada Suave (Pera) -->
+          <article class="creation-spread is-reversed" data-category="frutada" data-reveal>
+            <div class="creation-media" data-reveal-media>
+              <img
+                src="assets/olfactory-pear-soft.jpg"
+                alt="Frasco fosco de body splash e sabonete artesanal botânico creme sobre linho e pedra travertino ao lado de duas peras frescas verde-douradas em luz suave"
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="creation-body">
+              <div class="creation-kicker">
+                <span class="mono-label">Família 02</span>
+                <span class="pill-note">Body Splash · Perfumes · Sabonetes</span>
+              </div>
+
+              <h3 class="creation-title">Frutadas Suaves &amp; Aconchegantes</h3>
+
+              <p class="creation-desc">
+                Fragrâncias tranquilas que fogem do doce enjoativo. A pera fresca abre com naturalidade
+                e se acomoda sobre notas botânicas delicadas — ideal para body splashes, perfumes
+                suaves e linhas de banho artesanais.
+              </p>
+
+              <div class="pyramid-interactive" data-pyramid>
+                <div class="pyramid-controls" role="tablist" aria-label="Camadas olfativas da família frutada suave">
+                  <button type="button" class="pyramid-btn is-active" role="tab" aria-selected="true" data-stage="saida">
+                    <span>Saída</span>
+                  </button>
+                  <button type="button" class="pyramid-btn" role="tab" aria-selected="false" data-stage="corpo">
+                    <span>Corpo</span>
+                  </button>
+                  <button type="button" class="pyramid-btn" role="tab" aria-selected="false" data-stage="fundo">
+                    <span>Fundo</span>
+                  </button>
+                </div>
+                <div class="pyramid-detail">
+                  <p class="pyramid-notes" data-stage-panel="saida">
+                    <strong>Primeira impressão:</strong> Pera fresca, néctar suave e orvalho verde sem excesso de doçura.
+                  </p>
+                  <p class="pyramid-notes" data-stage-panel="corpo" hidden>
+                    <strong>Coração da fragrância:</strong> Flor de camomila, pétalas brancas e folhas macias de sensação calma.
+                  </p>
+                  <p class="pyramid-notes" data-stage-panel="fundo" hidden>
+                    <strong>Assinatura na pele:</strong> Madeira clara, âmbar discreto e conforto prolongado para body splash e perfumes leves.
+                  </p>
+                </div>
+              </div>
+
+              <div class="creation-footer">
+                <span class="mono-label">Aplicação: Body Splash · Perfume Suave · Sabonete em Barra</span>
+                <a href="#contato" class="text-link">
+                  Desenvolver um produto assim
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · SOBRE -->
+    <section class="section section-about" id="sobre">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-visual" data-reveal-media>
+            <div class="about-photo-wrap">
+              <img
+                src="assets/about-atelier-lab.jpg"
+                alt="Bancada iluminada de formulação cosmética em pedra clara com frascos âmbar de essências naturais, béqueres de vidro, pipeta com gota dourada e folhas frescas de pera"
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="about-signature-card" data-reveal>
+              <blockquote class="about-quote">
+                “Cada fórmula nasce da escuta atenta — e ganha vida na bancada com equilíbrio e rigor técnico.”
+              </blockquote>
+              <div class="about-founders">
+                <div>
+                  <strong>Adriana Diorio</strong>
+                  <span>Frente Comercial</span>
+                </div>
+                <span class="founders-divider" aria-hidden="true"></span>
+                <div>
+                  <strong>Cristina Martins</strong>
+                  <span>Condução Técnica</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy" data-reveal>
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Sobre a CM
+            </p>
+
+            <h2 class="section-title">
+              Atendimento próximo, olhar técnico e respeito à <em>matéria-prima</em>.
+            </h2>
+
+            <p class="about-paragraph">
+              A CM Consultoria une conhecimento técnico em desenvolvimento cosmético à sensibilidade
+              de quem acompanha cada projeto de perto. Trabalhamos ao lado de marcas e empreendedores
+              para tirar ideias do papel com consistência, segurança e identidade própria.
+            </p>
+
+            <p class="about-paragraph">
+              Em perfumaria e body splashes, levamos essa mesma disciplina de bancada para acordes
+              naturais e frutados — criando tanto opções masculinas quanto femininas com frescor,
+              suavidade e acabamento profissional.
+            </p>
+
+            <ul class="about-pillars" data-reveal-stagger>
+              <li class="pillar-card">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3.5c-2.5 4.2-6 7-6 11a6 6 0 1 0 12 0c0-4-3.5-6.8-6-11Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Fórmulas autorais</strong>
+                  <span>Composições ajustadas ao perfil, público e posicionamento real da sua marca.</span>
+                </div>
+              </li>
+
+              <li class="pillar-card">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M5 19c2-6.5 6.5-11 14-13-1.5 7.5-6 12-12.5 13.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M5 19c2.5-2.5 5.5-5 9.5-7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Estética natural sem exageros</strong>
+                  <span>Notas de frutas e botânicos trabalhadas com suavidade, frescor e elegância.</span>
+                </div>
+              </li>
+
+              <li class="pillar-card">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.4" />
+                    <path d="M9 12.2 11.1 14.3 15.5 9.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Clareza em cada etapa</strong>
+                  <span>Contato direto com quem planeja o negócio e com quem formula na bancada.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · MÉTODO -->
+    <section class="section section-paper" id="metodo">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Nosso Método
+            </p>
+            <h2 class="section-title">
+              Do primeiro briefing à <em>entrega técnica</em>.
+            </h2>
+          </div>
+          <p class="section-intro">
+            Um fluxo direto, organizado em três etapas claras para transformar ideias em produtos
+            prontos para ganhar escala com previsibilidade.
+          </p>
+        </div>
+
+        <ol class="method-grid" data-reveal-stagger>
+          <li class="method-step">
+            <div class="method-step-head">
+              <span class="method-number">01</span>
+              <span class="mono-label">Escuta &amp; Direção</span>
+            </div>
+            <h3>Imersão &amp; Briefing Olfativo</h3>
+            <p>
+              Entendemos o posicionamento da marca, o público masculino, feminino ou unissex,
+              as notas desejadas e os requisitos técnicos do projeto.
+            </p>
+          </li>
+
+          <li class="method-step">
+            <div class="method-step-head">
+              <span class="method-number">02</span>
+              <span class="mono-label">Bancada &amp; Ajustes</span>
+            </div>
+            <h3>Desenvolvimento &amp; Prototipagem</h3>
+            <p>
+              Testamos combinações de matérias-primas, concentração de fragrância, textura e
+              comportamento sensorial até atingir o equilíbrio certo entre naturalidade e desempenho.
+            </p>
+          </li>
+
+          <li class="method-step">
+            <div class="method-step-head">
+              <span class="method-number">03</span>
+              <span class="mono-label">Segurança &amp; Prontidão</span>
+            </div>
+            <h3>Estabilidade &amp; Entrega Técnica</h3>
+            <p>
+              Validamos a consistência da fórmula e entregamos a documentação técnica organizada
+              para que a produção aconteça com segurança e fidelidade ao protótipo aprovado.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 06 · CONTATO -->
+    <section class="section section-contact" id="contato">
+      <div class="container">
+        <div class="contact-layout" data-reveal>
+          <div class="contact-intro">
+            <p class="eyebrow eyebrow-light">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Vamos conversar
+            </p>
+            <h2 class="contact-title">
+              Seu próximo perfume ou linha cosmética pode começar <em>aqui</em>.
+            </h2>
+            <p class="contact-lead">
+              Fale diretamente com a frente comercial para novos projetos e orçamentos, ou com a
+              área técnica para tirar dúvidas sobre formulação e viabilidade.
+            </p>
+
+            <!-- Espaço pronto para WhatsApp e Instagram (configurável em script.js) -->
+            <div class="social-channels" aria-label="Canais diretos">
+              <a
+                href="#contato"
+                class="social-pill"
+                id="whatsapp-contact-link"
+                data-channel="whatsapp"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon-social" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 21a9 9 0 1 0-7.79-4.5L3 21l4.6-1.2A8.96 8.96 0 0 0 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                  <path d="M9.5 9.2c.2-.4.5-.5.8-.3l1.1.8c.2.2.3.5.2.8l-.4.8c.6 1 1.4 1.8 2.4 2.4l.8-.4c.3-.1.6 0 .8.2l.8 1.1c.2.3.1.6-.3.8-.8.5-1.9.4-3-.2-1.5-.8-2.9-2.2-3.7-3.7-.6-1.1-.7-2.2-.2-3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                </svg>
+                <span>
+                  <strong>WhatsApp</strong>
+                  <small id="whatsapp-status-label">Em breve · atendimento direto</small>
+                </span>
+              </a>
+
+              <a
+                href="#contato"
+                class="social-pill"
+                id="instagram-contact-link"
+                data-channel="instagram"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon-social" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="4.5" stroke="currentColor" stroke-width="1.5" />
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5" />
+                  <circle cx="17.2" cy="6.8" r="1" fill="currentColor" />
+                </svg>
+                <span>
+                  <strong>Instagram</strong>
+                  <small id="instagram-status-label">@cmconsultoria · em breve</small>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <article class="contact-card">
+              <div class="contact-card-head">
+                <span class="mono-label">01 · Comercial</span>
+                <span class="contact-person">Adriana Diorio</span>
+              </div>
+              <p class="contact-role">Novos projetos, propostas e desenvolvimento de linhas.</p>
+              <p class="contact-email">adriana.diorio<wbr>@cmconsultoriacosmeticos.com.br</p>
+              <div class="contact-card-actions">
+                <a
+                  href="mailto:adriana.diorio@cmconsultoriacosmeticos.com.br?subject=Contato%20Comercial%20-%20CM%20Consultoria"
+                  class="btn btn-light"
+                >
+                  Enviar e-mail
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  data-copy-email="adriana.diorio@cmconsultoriacosmeticos.com.br"
+                >
+                  Copiar e-mail
+                </button>
+              </div>
+            </article>
+
+            <article class="contact-card">
+              <div class="contact-card-head">
+                <span class="mono-label">02 · Dúvidas Técnicas</span>
+                <span class="contact-person">Cristina Martins</span>
+              </div>
+              <p class="contact-role">Formulação, fragrâncias, matérias-primas e estabilidade.</p>
+              <p class="contact-email">cristina.martins<wbr>@cmconsultoriacosmeticos.com.br</p>
+              <div class="contact-card-actions">
+                <a
+                  href="mailto:cristina.martins@cmconsultoriacosmeticos.com.br?subject=D%C3%BAvidas%20T%C3%A9cnicas%20-%20CM%20Consultoria"
+                  class="btn btn-light"
+                >
+                  Enviar e-mail
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  data-copy-email="cristina.martins@cmconsultoriacosmeticos.com.br"
+                >
+                  Copiar e-mail
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="assets/cm-logo-transparent.png"
+          alt="CM Consultoria"
+          class="footer-logo"
+          width="36"
+          height="36"
+          loading="lazy"
+        />
+        <span>© <span id="current-year">2026</span> CM Consultoria em Desenvolvimento Cosmético</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Links do rodapé">
+        <a href="#inicio">Início</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#criacoes">Criações</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante discreto de WhatsApp (ativado automaticamente ao configurar o número em script.js) -->
+  <a
+    href="#contato"
+    class="whatsapp-fab"
+    id="whatsapp-fab"
+    aria-label="Falar com a CM Consultoria pelo WhatsApp"
+    rel="noopener noreferrer"
+  >
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 21a9 9 0 1 0-7.79-4.5L3 21l4.6-1.2A8.96 8.96 0 0 0 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+      <path d="M9.5 9.2c.2-.4.5-.5.8-.3l1.1.8c.2.2.3.5.2.8l-.4.8c.6 1 1.4 1.8 2.4 2.4l.8-.4c.3-.1.6 0 .8.2l.8 1.1c.2.3.1.6-.3.8-.8.5-1.9.4-3-.2-1.5-.8-2.9-2.2-3.7-3.7-.6-1.1-.7-2.2-.2-3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+    </svg>
+    <span class="whatsapp-fab-label">WhatsApp</span>
+  </a>
+
+  <!-- Live region para feedback de cópia -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
