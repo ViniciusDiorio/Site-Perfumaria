@@ -695,22 +695,22 @@ ul, ol {
 
 .js-ready .hero-copy > * {
   opacity: 0;
-  animation: heroSlideIn 760ms var(--ease-out) forwards;
+  animation: heroSlideIn 1050ms var(--ease-out) forwards;
 }
 
-.js-ready .hero-copy > *:nth-child(1) { animation-delay: 60ms; }
-.js-ready .hero-copy > *:nth-child(2) { animation-delay: 140ms; }
-.js-ready .hero-copy > *:nth-child(3) { animation-delay: 220ms; }
-.js-ready .hero-copy > *:nth-child(4) { animation-delay: 300ms; }
-.js-ready .hero-copy > *:nth-child(5) { animation-delay: 380ms; }
+.js-ready .hero-copy > *:nth-child(1) { animation-delay: 100ms; }
+.js-ready .hero-copy > *:nth-child(2) { animation-delay: 240ms; }
+.js-ready .hero-copy > *:nth-child(3) { animation-delay: 380ms; }
+.js-ready .hero-copy > *:nth-child(4) { animation-delay: 520ms; }
+.js-ready .hero-copy > *:nth-child(5) { animation-delay: 660ms; }
 
 .js-ready .hero-frame {
   opacity: 0;
-  animation: heroFrameReveal 980ms var(--ease-out) 120ms forwards;
+  animation: heroFrameReveal 1300ms var(--ease-out) 220ms forwards;
 }
 
 .js-ready .hero-frame img {
-  animation: heroImageSettle 1200ms var(--ease-out) 120ms both;
+  animation: heroImageSettle 1600ms var(--ease-out) 220ms both;
 }
 
 /* Faixa editorial clara com letreiro contínuo suave (CSS puro) */
@@ -1472,7 +1472,7 @@ ul, ol {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
-  transition: transform 520ms var(--ease-out), border-color var(--transition-base), box-shadow var(--transition-base), opacity 580ms var(--ease-out);
+  transition: transform 860ms var(--ease-out), border-color var(--transition-base), box-shadow var(--transition-base), opacity 900ms var(--ease-out);
 }
 
 /* Moldura interna artesanal (diferencia dos cards de Especialidades) */
@@ -1607,50 +1607,50 @@ ul, ol {
 
 .js-ready .method-flow .method-line {
   stroke-dashoffset: 1;
-  transition: stroke-dashoffset 680ms var(--ease-out);
+  transition: stroke-dashoffset 960ms var(--ease-out);
 }
 
 .js-ready .method-flow .method-dot {
   opacity: 0;
-  transition: opacity 260ms var(--ease-out);
+  transition: opacity 340ms var(--ease-out);
 }
 
 .js-ready .method-flow.is-visible .method-step-1 {
   opacity: 1;
   transform: translateY(0) scale(1);
-  transition-delay: 50ms;
+  transition-delay: 120ms;
 }
 
 .js-ready .method-flow.is-visible .method-line-1 {
   stroke-dashoffset: 0;
-  transition-delay: 460ms;
+  transition-delay: 720ms;
 }
 
 .js-ready .method-flow.is-visible .method-dot-1 {
   opacity: 1;
-  transition-delay: 1020ms;
+  transition-delay: 1520ms;
 }
 
 .js-ready .method-flow.is-visible .method-step-2 {
   opacity: 1;
   transform: translateY(0) scale(1);
-  transition-delay: 980ms;
+  transition-delay: 1460ms;
 }
 
 .js-ready .method-flow.is-visible .method-line-2 {
   stroke-dashoffset: 0;
-  transition-delay: 1420ms;
+  transition-delay: 2120ms;
 }
 
 .js-ready .method-flow.is-visible .method-dot-2 {
   opacity: 1;
-  transition-delay: 1980ms;
+  transition-delay: 2920ms;
 }
 
 .js-ready .method-flow.is-visible .method-step-3 {
   opacity: 1;
   transform: translateY(0) scale(1);
-  transition-delay: 1940ms;
+  transition-delay: 2860ms;
 }
 
 .js-ready .method-flow.is-visible .method-step:hover {
@@ -1911,8 +1911,8 @@ ul, ol {
 
 .js-ready [data-reveal] {
   opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 720ms var(--ease-out), transform 720ms var(--ease-out);
+  transform: translateY(18px);
+  transition: opacity 1050ms var(--ease-out), transform 1050ms var(--ease-out);
 }
 
 .js-ready [data-reveal].is-visible {
@@ -1923,8 +1923,8 @@ ul, ol {
 /* Especialidades: cards pousam com escala suave */
 .js-ready .specialties-grid[data-reveal-stagger] > .specialty-card {
   opacity: 0;
-  transform: translateY(26px) scale(0.94);
-  transition: opacity 680ms var(--ease-out), transform 680ms var(--ease-out), background-color var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+  transform: translateY(28px) scale(0.94);
+  transition: opacity 960ms var(--ease-out), transform 960ms var(--ease-out), background-color var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
 }
 
 .js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card {
@@ -1932,13 +1932,15 @@ ul, ol {
   transform: translateY(0) scale(1);
 }
 
-.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(2) { transition-delay: 90ms; }
-.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(3) { transition-delay: 180ms; }
-.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(4) { transition-delay: 270ms; }
-.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(5) { transition-delay: 360ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(1) { transition-delay: 80ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(2) { transition-delay: 230ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(3) { transition-delay: 380ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(4) { transition-delay: 530ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(5) { transition-delay: 680ms; }
 
 .js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:hover {
   transform: translateY(-4px) scale(1);
+  transition-duration: 320ms;
   transition-delay: 0ms;
 }
 
@@ -1951,7 +1953,7 @@ ul, ol {
 .js-ready .creation-spread .creation-media {
   opacity: 0;
   clip-path: inset(0 16% 0 0);
-  transition: opacity 760ms var(--ease-out), clip-path 880ms var(--ease-out);
+  transition: opacity 1100ms var(--ease-out), clip-path 1250ms var(--ease-out);
 }
 
 .js-ready .creation-spread.is-reversed .creation-media {
@@ -1960,17 +1962,17 @@ ul, ol {
 
 .js-ready .creation-spread .creation-media img {
   transform: scale(1.07);
-  transition: transform 980ms var(--ease-out);
+  transition: transform 1400ms var(--ease-out);
 }
 
 .js-ready .creation-spread .creation-body {
   opacity: 0;
-  transform: translateX(28px);
-  transition: opacity 740ms var(--ease-out) 140ms, transform 740ms var(--ease-out) 140ms;
+  transform: translateX(30px);
+  transition: opacity 1050ms var(--ease-out) 260ms, transform 1050ms var(--ease-out) 260ms;
 }
 
 .js-ready .creation-spread.is-reversed .creation-body {
-  transform: translateX(-28px);
+  transform: translateX(-30px);
 }
 
 .js-ready .creation-spread.is-visible .creation-media {
@@ -1991,7 +1993,7 @@ ul, ol {
 .js-ready .about-visual[data-reveal-media] .about-photo-wrap {
   opacity: 0;
   clip-path: inset(12% 0 0 0);
-  transition: opacity 800ms var(--ease-out), clip-path 920ms var(--ease-out);
+  transition: opacity 1100ms var(--ease-out), clip-path 1250ms var(--ease-out);
 }
 
 .js-ready .about-visual[data-reveal-media].is-visible .about-photo-wrap {
@@ -2001,7 +2003,7 @@ ul, ol {
 
 .js-ready .about-visual[data-reveal-media] img {
   transform: scale(1.06);
-  transition: transform 1000ms var(--ease-out);
+  transition: transform 1400ms var(--ease-out);
 }
 
 .js-ready .about-visual[data-reveal-media].is-visible img {
@@ -2011,7 +2013,7 @@ ul, ol {
 .js-ready .about-signature-card[data-reveal] {
   opacity: 0;
   transform: translateY(24px) scale(0.96);
-  transition: opacity 720ms var(--ease-out) 180ms, transform 720ms var(--ease-out) 180ms;
+  transition: opacity 1050ms var(--ease-out) 300ms, transform 1050ms var(--ease-out) 300ms;
 }
 
 .js-ready .about-signature-card[data-reveal].is-visible {
@@ -2021,8 +2023,8 @@ ul, ol {
 
 .js-ready .about-pillars[data-reveal-stagger] > .pillar-card {
   opacity: 0;
-  transform: translateX(-24px);
-  transition: opacity 620ms var(--ease-out), transform 620ms var(--ease-out), border-color var(--transition-base), box-shadow var(--transition-base);
+  transform: translateX(-26px);
+  transition: opacity 900ms var(--ease-out), transform 900ms var(--ease-out), border-color var(--transition-base), box-shadow var(--transition-base);
 }
 
 .js-ready .about-pillars[data-reveal-stagger].is-visible > .pillar-card {
@@ -2030,19 +2032,21 @@ ul, ol {
   transform: translateX(0);
 }
 
-.js-ready .about-pillars[data-reveal-stagger].is-visible > .pillar-card:nth-child(2) { transition-delay: 110ms; }
-.js-ready .about-pillars[data-reveal-stagger].is-visible > .pillar-card:nth-child(3) { transition-delay: 220ms; }
+.js-ready .about-pillars[data-reveal-stagger].is-visible > .pillar-card:nth-child(1) { transition-delay: 100ms; }
+.js-ready .about-pillars[data-reveal-stagger].is-visible > .pillar-card:nth-child(2) { transition-delay: 280ms; }
+.js-ready .about-pillars[data-reveal-stagger].is-visible > .pillar-card:nth-child(3) { transition-delay: 460ms; }
 
 .js-ready .about-pillars[data-reveal-stagger].is-visible > .pillar-card:hover {
   transform: translateY(-2px);
+  transition-duration: 300ms;
   transition-delay: 0ms;
 }
 
 /* Contato: cards deslizam da direita em sequência */
 .js-ready .contact-cards[data-reveal-stagger] > .contact-card {
   opacity: 0;
-  transform: translateX(26px) scale(0.97);
-  transition: opacity 680ms var(--ease-out), transform 680ms var(--ease-out), border-color var(--transition-base);
+  transform: translateX(28px) scale(0.97);
+  transition: opacity 960ms var(--ease-out), transform 960ms var(--ease-out), border-color var(--transition-base);
 }
 
 .js-ready .contact-cards[data-reveal-stagger].is-visible > .contact-card {
@@ -2050,11 +2054,12 @@ ul, ol {
   transform: translateX(0) scale(1);
 }
 
-.js-ready .contact-cards[data-reveal-stagger].is-visible > .contact-card:nth-child(1) { transition-delay: 100ms; }
-.js-ready .contact-cards[data-reveal-stagger].is-visible > .contact-card:nth-child(2) { transition-delay: 240ms; }
+.js-ready .contact-cards[data-reveal-stagger].is-visible > .contact-card:nth-child(1) { transition-delay: 160ms; }
+.js-ready .contact-cards[data-reveal-stagger].is-visible > .contact-card:nth-child(2) { transition-delay: 380ms; }
 
 .js-ready .contact-cards[data-reveal-stagger].is-visible > .contact-card:hover {
   transform: translateY(-2px) scale(1);
+  transition-duration: 300ms;
   transition-delay: 0ms;
 }
 
@@ -2167,7 +2172,7 @@ ul, ol {
   .js-ready .method-flow .method-step-1::before,
   .js-ready .method-flow .method-step-2::before {
     transform: translateX(-50%) scaleY(0);
-    transition: transform 480ms var(--ease-out);
+    transition: transform 700ms var(--ease-out);
   }
 
   .js-ready .method-flow .method-step-1,
@@ -2177,25 +2182,25 @@ ul, ol {
   }
 
   .js-ready .method-flow.is-visible .method-step-1 {
-    transition-delay: 50ms;
+    transition-delay: 100ms;
   }
 
   .js-ready .method-flow.is-visible .method-step-1::before {
     transform: translateX(-50%) scaleY(1);
-    transition-delay: 420ms;
+    transition-delay: 640ms;
   }
 
   .js-ready .method-flow.is-visible .method-step-2 {
-    transition-delay: 760ms;
+    transition-delay: 1180ms;
   }
 
   .js-ready .method-flow.is-visible .method-step-2::before {
     transform: translateX(-50%) scaleY(1);
-    transition-delay: 1120ms;
+    transition-delay: 1720ms;
   }
 
   .js-ready .method-flow.is-visible .method-step-3 {
-    transition-delay: 1460ms;
+    transition-delay: 2260ms;
   }
 
   /* Fragrâncias e contato sem deslocamento lateral excessivo no mobile */
