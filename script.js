@@ -259,11 +259,11 @@ function initReveal() {
         }
       });
     },
-    { threshold: 0.1, rootMargin: "0px 0px -14% 0px" }
+    { threshold: 0.06, rootMargin: "0px 0px -6% 0px" }
   );
 
   elements.forEach((el) => {
-    if (el.getBoundingClientRect().top <= window.innerHeight * 0.84) {
+    if (el.getBoundingClientRect().top <= window.innerHeight * 0.9) {
       el.classList.add("is-visible");
     } else {
       observer.observe(el);
