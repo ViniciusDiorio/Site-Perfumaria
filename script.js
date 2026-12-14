@@ -169,9 +169,14 @@ function initOlfactoryTabs() {
   const cards = document.querySelectorAll(".creation-spread");
   if (!tabs.length || !cards.length) return;
 
+  let replayTimers = [];
+
   tabs.forEach((tab) => {
     tab.addEventListener("click", () => {
       const filter = tab.dataset.filter;
+
+      replayTimers.forEach((id) => window.clearTimeout(id));
+      replayTimers = [];
 
       tabs.forEach((btn) => {
         const isCurrent = btn === tab;
@@ -179,14 +184,28 @@ function initOlfactoryTabs() {
         btn.setAttribute("aria-selected", String(isCurrent));
       });
 
+      const visibleCards = [];
       cards.forEach((card) => {
         const match = filter === "todos" || card.dataset.category === filter;
         card.hidden = !match;
         if (match) {
-          card.classList.remove("is-entering");
-          void card.offsetWidth;
-          card.classList.add("is-entering");
+          card.classList.add("is-resetting");
+          card.classList.remove("is-visible", "is-entering");
+          visibleCards.push(card);
         }
+      });
+
+      if (!visibleCards.length) return;
+
+      // Força reflow para reiniciar o estado inicial da animação antes de disparar novamente
+      void visibleCards[0].offsetWidth;
+
+      visibleCards.forEach((card, index) => {
+        card.classList.remove("is-resetting");
+        const timerId = window.setTimeout(() => {
+          card.classList.add("is-visible");
+        }, 30 + index * 160);
+        replayTimers.push(timerId);
       });
     });
   });
@@ -259,11 +278,11 @@ function initReveal() {
         }
       });
     },
-    { threshold: 0.06, rootMargin: "0px 0px -6% 0px" }
+    { threshold: 0.16, rootMargin: "0px 0px -12% 0px" }
   );
 
   elements.forEach((el) => {
-    if (el.getBoundingClientRect().top <= window.innerHeight * 0.9) {
+    if (el.getBoundingClientRect().top <= window.innerHeight * 0.85) {
       el.classList.add("is-visible");
     } else {
       observer.observe(el);

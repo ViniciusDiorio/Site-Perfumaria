@@ -803,17 +803,15 @@ ul, ol {
   text-wrap: pretty;
 }
 
-.hero-lead strong,
-.section-intro strong,
-.creation-desc strong,
-.about-paragraph strong {
-  color: var(--ink-primary);
+.text-accent {
+  font-style: italic;
   font-weight: 500;
-}
-
-.contact-lead strong {
-  color: var(--ink-light);
-  font-weight: 500;
+  color: var(--accent-olive);
+  background-image: linear-gradient(120deg, rgba(166, 134, 74, 0.32), rgba(166, 134, 74, 0.32));
+  background-repeat: no-repeat;
+  background-size: 100% 1px;
+  background-position: 0 94%;
+  padding-bottom: 1px;
 }
 
 /* ==========================================================================
@@ -967,33 +965,53 @@ ul, ol {
 .olfactory-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-bottom: 2.25rem;
+  align-items: center;
+  gap: 0.5rem 2.25rem;
+  margin-bottom: 2.75rem;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
 .tab-btn {
-  padding: 0.65rem 1.35rem;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-strong);
+  position: relative;
+  padding: 0.75rem 0.15rem 0.9rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   font-family: var(--font-sans);
-  font-size: 0.92rem;
-  font-weight: 500;
+  font-size: 1rem;
+  font-weight: 400;
   letter-spacing: 0.01em;
-  color: var(--ink-secondary);
-  background: var(--bg-paper);
-  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+  color: var(--ink-muted);
+  transition: color var(--transition-fast);
+}
+
+.tab-btn::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: -1px;
+  height: 2px;
+  background: var(--accent-pear);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 380ms var(--ease-out);
 }
 
 .tab-btn:hover {
-  border-color: var(--bg-olive);
   color: var(--ink-primary);
-  transform: translateY(-1px);
+}
+
+.tab-btn:hover::after {
+  transform: scaleX(0.45);
 }
 
 .tab-btn.is-active {
-  background: var(--bg-olive);
-  border-color: var(--bg-olive);
-  color: var(--ink-light);
+  color: var(--ink-primary);
+  font-weight: 500;
+}
+
+.tab-btn.is-active::after {
+  transform: scaleX(1);
 }
 
 .creations-stack {
@@ -1096,18 +1114,65 @@ ul, ol {
   border-radius: var(--radius-sm);
 }
 
+.creation-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-block: auto;
+  padding-block: 0.75rem;
+}
+
 .creation-title {
   font-family: var(--font-serif);
-  font-size: clamp(1.85rem, 2.8vw, 2.45rem);
+  font-size: clamp(2.25rem, 3.4vw, 3.05rem);
   font-weight: 500;
-  line-height: 1.15;
+  line-height: 1.06;
   color: var(--ink-primary);
 }
 
+.creation-ornament {
+  position: relative;
+  display: block;
+  width: 68px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent-pear), transparent);
+}
+
+.creation-ornament::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  background: var(--accent-pear);
+  transform: translateY(-50%) rotate(45deg);
+}
+
 .creation-desc {
-  font-size: 0.96rem;
-  line-height: 1.7;
-  color: var(--ink-secondary);
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 1.8vw, 1.55rem);
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--ink-primary);
+  max-width: 30ch;
+}
+
+.creation-mood {
+  font-size: 0.94rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+.creation-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--border-subtle);
 }
 
 .pyramid-interactive {
@@ -1458,20 +1523,21 @@ ul, ol {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: start;
-  gap: clamp(3.75rem, 6.2vw, 6.25rem);
+  gap: clamp(3rem, 5vw, 5.25rem);
 }
 
 .method-step {
   position: relative;
   z-index: 1;
-  padding: clamp(2rem, 3vw, 2.6rem);
+  width: 100%;
+  padding: clamp(2rem, 3vw, 2.65rem) clamp(2.1rem, 3.2vw, 2.85rem);
   background: var(--bg-paper);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   box-shadow: 0 12px 30px rgba(37, 41, 32, 0.05);
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 1.2rem;
   transition: transform 860ms var(--ease-out), border-color var(--transition-base), box-shadow var(--transition-base), opacity 900ms var(--ease-out);
 }
 
@@ -1500,17 +1566,20 @@ ul, ol {
   pointer-events: none;
 }
 
-/* Disposição escalonada: 01 no meio, 02 mais acima, 03 mais abaixo */
+/* Disposição orgânica e espalhada sem aumentar a altura da seção */
 .method-step-1 {
-  margin-top: 3.25rem;
+  justify-self: start;
+  margin-top: 4.8rem;
 }
 
 .method-step-2 {
+  justify-self: center;
   margin-top: 0;
 }
 
 .method-step-3 {
-  margin-top: 6.5rem;
+  justify-self: end;
+  margin-top: 2.8rem;
 }
 
 .method-step:hover {
@@ -1912,7 +1981,7 @@ ul, ol {
 .js-ready [data-reveal] {
   opacity: 0;
   transform: translateY(18px);
-  transition: opacity 1050ms var(--ease-out), transform 1050ms var(--ease-out);
+  transition: opacity 1200ms var(--ease-out), transform 1200ms var(--ease-out);
 }
 
 .js-ready [data-reveal].is-visible {
@@ -1924,7 +1993,7 @@ ul, ol {
 .js-ready .specialties-grid[data-reveal-stagger] > .specialty-card {
   opacity: 0;
   transform: translateY(28px) scale(0.94);
-  transition: opacity 960ms var(--ease-out), transform 960ms var(--ease-out), background-color var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+  transition: opacity 1150ms var(--ease-out), transform 1150ms var(--ease-out), background-color var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
 }
 
 .js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card {
@@ -1932,11 +2001,11 @@ ul, ol {
   transform: translateY(0) scale(1);
 }
 
-.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(1) { transition-delay: 80ms; }
-.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(2) { transition-delay: 230ms; }
-.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(3) { transition-delay: 380ms; }
-.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(4) { transition-delay: 530ms; }
-.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(5) { transition-delay: 680ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(1) { transition-delay: 100ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(2) { transition-delay: 260ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(3) { transition-delay: 420ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(4) { transition-delay: 580ms; }
+.js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:nth-child(5) { transition-delay: 740ms; }
 
 .js-ready .specialties-grid[data-reveal-stagger].is-visible > .specialty-card:hover {
   transform: translateY(-4px) scale(1);
@@ -1950,10 +2019,16 @@ ul, ol {
   transform: none;
 }
 
+.js-ready .creation-spread.is-resetting .creation-media,
+.js-ready .creation-spread.is-resetting .creation-media img,
+.js-ready .creation-spread.is-resetting .creation-body {
+  transition: none !important;
+}
+
 .js-ready .creation-spread .creation-media {
   opacity: 0;
   clip-path: inset(0 16% 0 0);
-  transition: opacity 1100ms var(--ease-out), clip-path 1250ms var(--ease-out);
+  transition: opacity 1250ms var(--ease-out), clip-path 1400ms var(--ease-out);
 }
 
 .js-ready .creation-spread.is-reversed .creation-media {
@@ -1962,13 +2037,13 @@ ul, ol {
 
 .js-ready .creation-spread .creation-media img {
   transform: scale(1.07);
-  transition: transform 1400ms var(--ease-out);
+  transition: transform 1550ms var(--ease-out);
 }
 
 .js-ready .creation-spread .creation-body {
   opacity: 0;
   transform: translateX(30px);
-  transition: opacity 1050ms var(--ease-out) 260ms, transform 1050ms var(--ease-out) 260ms;
+  transition: opacity 1200ms var(--ease-out) 280ms, transform 1200ms var(--ease-out) 280ms;
 }
 
 .js-ready .creation-spread.is-reversed .creation-body {
@@ -2159,6 +2234,8 @@ ul, ol {
   .method-step-1,
   .method-step-2,
   .method-step-3 {
+    max-width: none;
+    justify-self: stretch;
     margin-top: 0;
   }
 
