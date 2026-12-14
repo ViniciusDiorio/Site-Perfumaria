@@ -20,6 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileMenu();
   initOlfactoryTabs();
   initPyramidControls();
+  initProductOrderLinks();
   initCopyEmail();
   initReveal();
   initActiveNav();
@@ -231,6 +232,38 @@ function initPyramidControls() {
           panel.hidden = panel.getAttribute("data-stage-panel") !== stage;
         });
       });
+    });
+  });
+}
+
+function initProductOrderLinks() {
+  const orderLinks = document.querySelectorAll("[data-product]");
+  const commercialEmail = document.getElementById("commercial-email-link");
+  const waLink = document.getElementById("whatsapp-contact-link");
+  if (!orderLinks.length) return;
+
+  const baseEmail = "adriana.diorio@cmconsultoriacosmeticos.com.br";
+
+  orderLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      const product = link.getAttribute("data-product");
+      if (!product) return;
+
+      if (commercialEmail) {
+        const subject = encodeURIComponent(`Encomenda CM Artesanais - Body Splash ${product}`);
+        const body = encodeURIComponent(
+          `Olá! Gostaria de encomendar o Body Splash ${product} (160ml) da linha CM Artesanais.`
+        );
+        commercialEmail.href = `mailto:${baseEmail}?subject=${subject}&body=${body}`;
+      }
+
+      if (waLink && CM_CONFIG.whatsappNumber) {
+        const cleanNumber = CM_CONFIG.whatsappNumber.replace(/\D/g, "");
+        const message = `Olá! Gostaria de encomendar o Body Splash ${product} (160ml) da linha CM Artesanais.`;
+        waLink.href = `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`;
+      }
+
+      showToast(`Body Splash ${product} selecionado. Envie seu pedido pelos canais abaixo.`);
     });
   });
 }
